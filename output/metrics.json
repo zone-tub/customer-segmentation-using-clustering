@@ -1,0 +1,15 @@
+{
+    "dataset_rows_after_cleaning": 200,
+    "number_of_clusters": 3,
+    "silhouette_score": 0.357793388710272,
+    "features_used": [
+        "Age",
+        "Annual Income (k$)",
+        "Spending Score (1-100)"
+    ],
+    "segment_sizes": {
+        "Medium Spenders": 68,
+        "High Spenders": 41,
+        "Low Spenders": 91
+    }
+}
